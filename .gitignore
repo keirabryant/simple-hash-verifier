@@ -1,0 +1,11 @@
+# keirabryant local ignores (8ceb4b)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+coverage.xml
+.mypy_cache/
